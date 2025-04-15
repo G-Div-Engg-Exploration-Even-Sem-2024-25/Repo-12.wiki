@@ -1,5 +1,6 @@
-                     Table 1: Questions and answers
+[1.1 Question and answer](hi)                   
 
+                     Table 1: Questions and answers
 | Sl.No                                                                                                                                                       | Questions                                     | Answer                                | Objective/Function/Constraint |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|---------------------------------------|-------------------------------|
 | 1.                                                                                                                                                          | Should the machine be automatic or manual?    | The Machine should be semiautomatic   | Objective                     |
