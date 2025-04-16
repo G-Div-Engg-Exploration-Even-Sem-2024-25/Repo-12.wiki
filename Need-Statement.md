@@ -1,4 +1,4 @@
-###  [1.1 Question and answer](hi)                   
+#   [1.1 Question and answer](hi)                   
 
                      Table 1: Questions and answers
 | Sl.No                                                                                                                                                       | Questions                                     | Answer                                | Objective/Function/Constraint |
@@ -16,7 +16,7 @@
 
 
 
-### [1.2 Basic Survey and requirements](hi2)
+#  [1.2 Basic Survey and requirements](hi2)
               Table 2: Observation from a literature survey
 
 | Sl.No                        | Observation from Surveys                                    | Requirements |
@@ -27,7 +27,7 @@
 | 4.	|No of Coins counted | The machine should count 50 coins per minute               |              |
 | 5.	|Materials to be used      | Materials used to build, must be non toxic and light weight |              |
 
-### [1.3 Identifying Client's Objectives](hi3)
+#  [1.3 Identifying Client's Objectives](hi3)
 _Step 1: Prepare a list of design objectives_
 
             Table 3: Objectives identified
@@ -38,4 +38,24 @@ _Step 1: Prepare a list of design objectives_
 | 02    | Machine should be portable.       |
 | 03    | Machine should be secure.       |
 | 04    | Machine should be User-friendly.  |
+
+   ###   [Problem definition version 1.1 :-](hello)
+_Build a piggy bank using Arduino that can automatically sense and count the coins added to the piggy bank. The total amount of money in the piggy bank will be displayed on an LCD screen._
+
+#  [1.4 Identify constraints](hi4)
+_Step 1: Prepare a list of design constraints_
+
+      Table 4: Identified Constraints
+| Sl.No | Constraints                                      |
+|-------|--------------------------------------------------|
+| 01    | Machine should be less weighted.                 |
+| 02    | Dimensions 25 x 25 x 30 cm                            |
+| 03    | Machine should fix at least two caps per minute. |
+| 04    | It should hold money safely       |
+| 05    | Machine should cap one bottle at a time.         |
+| 06    | The machine should work for 3 HRS continuously.  |
+| 07    | Machine should be durable for 8 to 10 uses.      |
+| 08    | It must be made up of non-toxic material.        |
+| 09    | Cost of the machine should be within Rs-5000     |
+
 
