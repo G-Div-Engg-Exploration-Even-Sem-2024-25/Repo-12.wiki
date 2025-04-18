@@ -57,5 +57,20 @@ _Step 1: Prepare a list of design constraints_
 | 07    | Machine should be durable for 8 to 10 uses.      |
 | 08    | It must be made up of non-toxic material.        |
 | 09    | Cost of the machine should be within Rs-5000     |
+### [Problem definition version 1.2 :-](hi5)
+_Build a piggy bank using Arduino that can automatically sense and count the coins added to the piggy bank. The total amount of money in the piggy bank will be displayed on an LCD screen that should hold up to ₹5000 or 500 coins,Should not exceed 2 kg when full, Should not exceed 25 × 25 × 30 cm for portability, Should run on low power, using 2 AA batteries or rechargeable batteries, Should last for at least 3 years._
 
+# [1.5 Establish Functions](hi6)
+_Step 1: Prepare a list of design functions_
 
+          Table 5: Identified Functions
+| Sl.No | Functions                                            |
+|-------|------------------------------------------------------|
+| 01    | Store coins and notes securely                                      |
+| 02    | Count coins automatically  |
+| 03    | Alert when it is full |
+| 04    | Display the total savings             |
+| 05    | Detect the coins                                   |
+| 06    | Support easy withdrawal of money                                          |
+
+_Build a piggy bank using Arduino that can automatically sense and count the coins added to the piggy bank. The total amount of money in the piggy bank will be displayed on an LCD screen such that: it should hold money safely, it should calculate the total amount stored., it should notify the user., it should show the saved amount on a screen., it should allow users to access money easily_
